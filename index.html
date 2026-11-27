@@ -3,10 +3,18 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Labordaten Import/Export µLabTool HL7 GDT LDT PDF ASTM</title>
+    <meta name="description"
+      content="Automatische Verarbeitung von medizinischer Analysedaten in standardisierte Datenformate">
+    <meta property="og:title" content="µLabTool">
+    <meta property="og:description"
+      content="Verarbeitung medizinischer Analysedaten">
+    <meta property="og:image" content="https://muehlis.org">
+    <meta property="og:url" content="https://muehlis.org">
+    <meta property="og:type" content="website">
     <link rel="stylesheet" href="./assets/css/bootstrap.min.css" />
     <link rel="icon" type="image/png" href="./img/favicon.png" />
     <link rel="stylesheet" type="text/css" href="./assets/css/style.css" />
-    <title>µLabTool</title>
   </head>
   <body>
     <nav class="navbar navbar-expand-md navbar-dark fixed-top">
@@ -16,8 +24,7 @@
           type="button"
           data-bs-toggle="collapse"
           data-bs-target="#navbarNav"
-          class="navbar-toggler"
-        >
+          class="navbar-toggler">
           <span class="navbar-toggler-icon"></span>
         </button>
 
@@ -47,7 +54,8 @@
     </nav>
     <div class="container-md bg-primary text-light mt-5">
       <h1>Willkommen auf der Seite rund um µLabTool!</h1>
-      <h4 class="mb-3">Thomas Mühlbauer - Sichere Datenverarbeitung - Seite in Arbeit - Firma vor Gründung!</h4>
+      <h4 class="mb-3">Thomas Mühlbauer - Sichere Datenverarbeitung - Seite in
+        Arbeit - Firma vor Gründung!</h4>
       <div>
         <img src="./img/BeispieldatenZybio.png" alt="µLabTool in Aktion" />
       </div>
@@ -61,7 +69,8 @@
         Ambulanzen und kleine Labore, die Laborergebnisse schnell, sicher und
         standardisiert weiterverarbeiten möchten.
       </p>
-      <p>Ferner unterstützt das Tool Formatkonvertierung zwischen gängigen Labordatenstandards.</p>
+      <p>Ferner unterstützt das Tool Formatkonvertierung zwischen gängigen
+        Labordatenstandards.</p>
 
       <h3>Leistungsumfang</h3>
       <ul>
@@ -69,7 +78,8 @@
           Automatische Übernahme von Messergebnissen von unterstützten
           Laborgeräten
         </li>
-        <li>Speicherung der Ergebnisse in den Formaten: PDF, HL7 V2.6, GDT2.1 und LDT2.x</li>
+        <li>Speicherung der Ergebnisse in den Formaten: PDF, HL7 V2.6, GDT2.1
+          und LDT2.x</li>
         <li>Freie Wahl des Speicherortes für exportierte Daten</li>
         <li>Unterstützung für den Export gespeicherter Gerätemessungen</li>
         <li>
@@ -78,8 +88,11 @@
         </li>
         <li>Einfache und übersichtliche Bedienung</li>
         <li>Integration in den Windows-Autostart möglich</li>
-        <li>Weitere Laborgeräte und Formate können bei Bedarf eingebunden werden</li>
-        <li>Der Letztstand der Software steht auf der Website immer frei zum Download zur Verfügung (Freischaltung von Merkmalen über Lizenzdatei!)</li>
+        <li>Weitere Laborgeräte und Formate können bei Bedarf eingebunden
+          werden</li>
+        <li>Der Letztstand der Software steht auf der Website immer frei zum
+          Download zur Verfügung (Freischaltung von Merkmalen über
+          Lizenzdatei!)</li>
         <li>
           Lauffähig auf aktuellen Windows-Versionen, andere Betriebssysteme auf
           Anfrage
@@ -101,306 +114,313 @@
       <!-- Carousel -->
       <section id="devices">
         <h3>Derzeit unterstützte Geräte</h3>
-        <p>Hier sieht man die Laborgeräte, die aktuell unterstützt werden. Das Geräteportfolio wird laufend erweitert.</p>
-          <div class="carousel slide mb-3" id="slider">
-            <!-- Indicators -->
-            <div class="carousel-indicators">
-              <button
-                class="active"
-                data-bs-slide-to="0"
-                data-bs-target="#slider"
-              ></button>
-              <button data-bs-slide-to="1" data-bs-target="#slider"></button>
-              <button data-bs-slide-to="2" data-bs-target="#slider"></button>
-              <button data-bs-slide-to="3" data-bs-target="#slider"></button>
-            </div>
-
-            <div class="carousel-inner rounded-5">
-              <div class="carousel-item active">
-                <img
-                  src="./img/zybio_sw.webp"
-                  alt="Zybio Z3 CRP"
-                  class="d-block w-100 rounded-5"
-                />
-                <div
-                  class="carousel-caption d-md-block bg-secondary opacity-75"
-                >
-                  <h5>Blutanalysegerät Zybio Z3 CRP</h5>
-                </div>
-              </div>
-
-              <div class="carousel-item">
-                <img
-                  src="./img/mythic18_sw.webp"
-                  alt="Mythic 18"
-                  class="d-block w-100 rounded-5"
-                />
-                <div
-                  class="carousel-caption d-md-block bg-secondary opacity-75"
-                >
-                  <h5>Blutanalysegerät Mythic 18</h5>
-                </div>
-              </div>
-
-              <div class="carousel-item">
-                <img
-                  src="./img/clinitek_sw.webp"
-                  alt="Siemens Clinitek Status;"
-                  class="d-block w-100 rounded-5"
-                />
-                <div
-                  class="carousel-caption d-md-block bg-secondary opacity-75"
-                >
-                  <h5>Urinanalysegerät Siemens Clinitek Status&#174;</h5>
-                </div>
-              </div>
-
-              <div class="carousel-item">
-                <img
-                  src="./img/urisys1100_sw.webp"
-                  alt="Roche Urisys 1100"
-                  class="d-block w-100 rounded-5"
-                />
-                <div
-                  class="carousel-caption d-md-block bg-secondary opacity-75"
-                >
-                  <h5>Urinanalysegerät Roche Urisys&#174; 1100</h5>
-                </div>
-              </div>
-            </div>
-            <!-- Buttons -->
+        <p>Hier sieht man die Laborgeräte, die aktuell unterstützt werden. Das
+          Geräteportfolio wird laufend erweitert.</p>
+        <div class="carousel slide mb-3" id="slider">
+          <!-- Indicators -->
+          <div class="carousel-indicators">
             <button
-              class="carousel-control-prev"
-              data-bs-slide="prev"
-              data-bs-target="#slider"
-            >
-              <span class="carousel-control-prev-icon"></span>
-              <span class="visually-hidden">Previous</span>
-            </button>
-            <button
-              class="carousel-control-next"
-              data-bs-slide="next"
-              data-bs-target="#slider"
-            >
-              <span class="carousel-control-next-icon"></span>
-              <span class="visually-hidden">Next</span>
-            </button>
+              class="active"
+              data-bs-slide-to="0"
+              data-bs-target="#slider"></button>
+            <button data-bs-slide-to="1" data-bs-target="#slider"></button>
+            <button data-bs-slide-to="2" data-bs-target="#slider"></button>
+            <button data-bs-slide-to="3" data-bs-target="#slider"></button>
           </div>
+
+          <div class="carousel-inner rounded-5">
+            <div class="carousel-item active">
+              <img
+                src="./img/zybio_sw.webp"
+                alt="Zybio Z3 CRP"
+                class="d-block w-100 rounded-5" />
+              <div
+                class="carousel-caption d-md-block bg-secondary opacity-75">
+                <h5>Blutanalysegerät Zybio Z3 CRP</h5>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <img
+                src="./img/mythic18_sw.webp"
+                alt="Mythic 18"
+                class="d-block w-100 rounded-5" />
+              <div
+                class="carousel-caption d-md-block bg-secondary opacity-75">
+                <h5>Blutanalysegerät Mythic 18</h5>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <img
+                src="./img/clinitek_sw.webp"
+                alt="Siemens Clinitek Status;"
+                class="d-block w-100 rounded-5" />
+              <div
+                class="carousel-caption d-md-block bg-secondary opacity-75">
+                <h5>Urinanalysegerät Siemens Clinitek Status&#174;</h5>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <img
+                src="./img/urisys1100_sw.webp"
+                alt="Roche Urisys 1100"
+                class="d-block w-100 rounded-5" />
+              <div
+                class="carousel-caption d-md-block bg-secondary opacity-75">
+                <h5>Urinanalysegerät Roche Urisys&#174; 1100</h5>
+              </div>
+            </div>
+          </div>
+          <!-- Buttons -->
+          <button
+            class="carousel-control-prev"
+            data-bs-slide="prev"
+            data-bs-target="#slider">
+            <span class="carousel-control-prev-icon"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            data-bs-slide="next"
+            data-bs-target="#slider">
+            <span class="carousel-control-next-icon"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
       </section>
       <!-- Carousel -->
       <section id="formats">
         <h3>Derzeit unterstützte Formate</h3>
-        <p>Wie unten dargestellt werden aktuell diese Formate unterstützt: PDF, HL7 V2.6, GDT2.1 und LDT2.x</p>
-          <div class="carousel slide mb-3" id="slider-formats">
-            <!-- Indicators -->
-            <div class="carousel-indicators">
-              <button
-                class="active"
-                data-bs-slide-to="0"
-                data-bs-target="#slider-formats"
-              ></button>
-              <button data-bs-slide-to="1" data-bs-target="#slider-formats"></button>
-              <button data-bs-slide-to="2" data-bs-target="#slider-formats"></button>
-              <button data-bs-slide-to="3" data-bs-target="#slider-formats"></button>
-            </div>
-
-            <div class="carousel-inner align-content-start">
-              <div class="carousel-item active">
-                <article class="format-item-normal-font">
-                  <h1>Hämatologischer Analysebericht</h1>
-                  <h2>Praxis Dr. Hilfreich</h2>
-                  <table class="table table-dark">
-                    <tbody>
-                      <tr>
-                        <td>Patienten-ID:</td>
-                        <td>123456789</td>
-                        <td>Proben-ID:</td>
-                        <td>4711</td>
-                      </tr>
-                      <tr>
-                        <td>Name:</td>
-                        <td></td>
-                        <td>Datum:</td>
-                        <td>19/02/2026 14:42</td>
-                      </tr>
-                      <tr>
-                        <td>Alter:</td>
-                        <td></td>
-                        <td>Druckzeit:</td>
-                        <td>10/11/2026 16:30</td>
-                      </tr>
-                    </tbody>
-                  </table>
-                  <table class="table table-dark">
-                    <tbody>
-                      <tr>
-                        <td>Parameter</td>
-                        <td>Ergebnis</td>
-                        <td>Ref.-Bereich</td>
-                        <td>Einheit</td>
-                      </tr>
-                    </tbody>
-                  </table>
-                </article>
-
-                <div class="carousel-caption d-md-block bg-secondary opacity-75">
-                  <h5>PDF</h5>
-                </div>
-              </div>
-
-              <div class="carousel-item">
-                <article class="format-item">
-                  MSH|^~\&|Z3|Zybio|||20260514164334||OUL^R22^OUL_R22|20260514164334194284|P|2.6||||||UNICODE<br>
-                  PID|1||^^^^MR||^|||0<br>
-                  PV1|1|0|^^|||||||||||||||||0<br>
-                  OBR|1||4711|01001^Automated Count^99MRC|||20260219143938|||||||||||||||||HM||||||||service<br>
-                  SPM|1|||BLD^Blood^HL70070<br>
-                  OBX|1|IS|03001^Take Mode^99MRC||O||||||F<br>
-                  OBX|2|IS|03002^Blood Mode^99MRC||W||||||F<br>
-                  OBX|3|IS|03003^Test Mode^99MRC||CBC||||||F<br>
-                  OBX|4|NM|31525-0^Age^LN||-1|yr|||||F<br>
-                  OBX|5|IS|04001^Ref Group^99MRC||1||||||F<br>
-                  OBX|6|NM|6790-2^WBC^LN||0.20|10^3/μL|3.5000-9.5000|L~A|||F<br>
-                  OBX|7|NM|731-0^LYM#^LN||***|10^3/μL|1.1000-3.2000|A|||F<br>
-                  OBX|8|NM|33154-7^MID#^LN||***|10^3/μL|0.1000-1.5000|A|||F<br>
-                  OBX|9|NM|19023-1^GRAN#^LN||***|10^3/μL|1.8000-6.3000|A|||F<br>
-                  OBX|10|NM|736-9^LYM%^LN||***|%|20.0000-50.0000|A|||F<br>
-                  OBX|11|NM|33155-4^MID%^LN||***|%|3.0000-15.0000|A|||F<br>
-                  OBX|12|NM|21482-6^GRAN%^LN||***|%|40.0000-75.0000|A|||F<br>
-                  OBX|13|NM|789-8^RBC^LN||0.00|10^6/μL|3.8000-5.8000|L~A|||F<br>
-                  OBX|14|NM|718-7^HGB^LN||0.0|g/dL|11.5000-17.5000|L~A|||F<br>
-                  OBX|15|NM|4544-3^HCT^LN||0.0|%|35.0000-50.0000|L~A|||F<br>
-                  OBX|16|NM|787-2^MCV^LN||***|fL|82.0000-100.0000|A|||F<br>
-                  OBX|17|NM|785-6^MCH^LN||***|pg|27.0000-34.0000|A|||F<br>
-                  OBX|18|NM|786-4^MCHC^LN||***|g/dL|31.6000-35.4000|A|||F<br>
-                  OBX|19|NM|788-0^RDW-CV^LN||***|%|11.5000-16.0000|A|||F<br>
-                  OBX|20|NM|22000-5^RDW-SD^LN||***|fL|35.0000-56.0000|A|||F<br>
-                  OBX|21|NM|777-3^PLT^LN||4|10^3/μL|125.0000-350.0000|L~A|||F<br>
-                  OBX|22|NM|33623-1^MPV^LN||***|fL|6.5000-12.0000|A|||F<br>
-                  OBX|23|NM|33207-3^PDW^LN||***|fL|9.0000-17.0000|A|||F<br>
-                  OBX|24|NM|12003^PCT^99MRC||***|%|0.1080-0.2820|A|||F<br>
-                  OBX|25|NM|35167-7^P-LCC^LN||***|10^3/μL|30.0000-90.0000|A|||F<br>
-                  OBX|26|NM|49386-7^P-LCR^LN||***|%|11.0000-45.0000|A|||F<br>
-                  OBX|27|IS|14001^Background/Aspirati on Abn.^99MRC||||||||F<br>
-                  OBX|28|IS|09001^Remark^99MRC||||||||F<br>
-                </article>
-
-                <div class="carousel-caption d-md-block bg-secondary opacity-75">
-                  <h5>HL7 V2.6</h5>
-                </div>
-              </div>
-
-              <div class="carousel-item">
-                <article class="format-item">
-                  01380006310<br>
-                  014810000883<br>
-                  01292182.1<br>
-                  01330004711<br>
-                  0193101Mustermann<br>
-                  0123102Max<br>
-                  0158402HEMA00<br>
-                  017620019022026<br>
-                  0156201144219<br>
-                  0376228WBC=5.79 10^3/uL (3.5 - 9.5)<br>
-                  0386228Lym#=1.74 10^3/uL (1.1 - 3.2)<br>
-                  0386228Mid#=0.27 10^3/uL (0.1 - 1.5)<br>
-                  0396228Gran#=3.78 10^3/uL (1.8 - 6.3)<br>
-                  0346228Lym%=30.0 % (20.0 - 50.0)<br>
-                  0326228Mid%=4.7 % (3.0 - 15.0)<br>
-                  0356228Gran%=65.3 % (40.0 - 75.0)<br>
-                  0376228RBC=5.03 10^6/uL (3.8 - 5.8)<br>
-                  0366228HGB=14.5 g/dL (11.5 - 17.5)<br>
-                  0336228HCT=44.6 % (35.0 - 50.0)<br>
-                  0356228MCV=88.8 fL (82.0 - 100.0)<br>
-                  0346228MCH=28.9 pg (27.0 - 34.0)<br>
-                  0376228MCHC=32.5 g/dL (31.6 - 35.4)<br>
-                  0366228RDW-CV=13.4 % (11.5 - 16.0)<br>
-                  0376228RDW-SD=39.7 fL (35.0 - 56.0)<br>
-                  0406228PLT=260 10^3/uL (125.0 - 350.0)<br>
-                  0326228MPV=8.6 fL (6.5 - 12.0)<br>
-                  0336228PDW=16.3 fL (9.0 - 17.0)<br>
-                  0366228PCT=0.225 % (0.108 - 0.282)<br>
-                  0396228P-LCC=42 10^3/uL (30.0 - 90.0)<br>
-                  0356228P-LCR=16.3 % (11.0 - 45.0)<br>
-                </article>
-                <div
-                  class="carousel-caption d-md-block bg-secondary opacity-75">
-                  <h5>GDT V2.1</h5>
-                </div>
-              </div>
-
-              <div class="carousel-item">
-                <article class="format-item">
-                  01380008220<br>
-                  014810000310<br>
-                  0199212LDT1014.01<br>
-                  0190201BSNR_NBSNR<br>
-                  0350203(N)BSNR-/Praxisbezeichnung<br>
-                  0180212999999900<br>
-                  0290211Arztname/Erläuterung<br>
-                  0350205Straße der (N)BSNR-Adresse<br>
-                  014021512345<br>
-                  0320216Ort der (N)BSNR-Adresse<br>
-                  0188300Testlabor<br>
-                  0250101KBV___Prüfnummer<br>
-                  01091064<br>
-                  0128312000<br>
-                  017910320260219<br>
-                  01380008204<br>
-                  014810001836<br>
-                  01384054711<br>
-                  0193101Mustermann<br>
-                  0123102Max<br>
-                  0348311Auftragsnummer des Labors<br>
-                  0388310Auftragsnummer des Einsenders<br>
-                  017830120261003<br>
-                </article>
-
-                <div
-                  class="carousel-caption d-md-block bg-secondary opacity-75">
-                  <h5>LDT v2.x</h5>
-                </div>
-              </div>
-            </div>
-            <!-- Buttons -->
+        <p>Wie unten dargestellt werden aktuell diese Formate unterstützt: PDF,
+          HL7 V2.6, GDT2.1 und LDT2.x<br>
+          ASTM wird als Transport-Protokoll unterstützt. Es wird jedoch nur
+          interpretiert und in ein übliches Exportformat umgewandelt.
+        </p>
+        <div class="carousel slide mb-3" id="slider-formats">
+          <!-- Indicators -->
+          <div class="carousel-indicators">
             <button
-              class="carousel-control-prev"
-              data-bs-slide="prev"
-              data-bs-target="#slider-formats"
-            >
-              <span class="carousel-control-prev-icon"></span>
-              <span class="visually-hidden">Previous</span>
-            </button>
-            <button
-              class="carousel-control-next"
-              data-bs-slide="next"
-              data-bs-target="#slider-formats"
-            >
-              <span class="carousel-control-next-icon"></span>
-              <span class="visually-hidden">Next</span>
-            </button>
+              class="active"
+              data-bs-slide-to="0"
+              data-bs-target="#slider-formats"></button>
+            <button data-bs-slide-to="1"
+              data-bs-target="#slider-formats"></button>
+            <button data-bs-slide-to="2"
+              data-bs-target="#slider-formats"></button>
+            <button data-bs-slide-to="3"
+              data-bs-target="#slider-formats"></button>
           </div>
+
+          <div class="carousel-inner align-content-start">
+            <div class="carousel-item active">
+              <article class="format-item-normal-font">
+                <h1>Hämatologischer Analysebericht</h1>
+                <h2>Praxis Dr. Hilfreich</h2>
+                <table class="table table-dark">
+                  <tbody>
+                    <tr>
+                      <td>Patienten-ID:</td>
+                      <td>123456789</td>
+                      <td>Proben-ID:</td>
+                      <td>4711</td>
+                    </tr>
+                    <tr>
+                      <td>Name:</td>
+                      <td></td>
+                      <td>Datum:</td>
+                      <td>19/02/2026 14:42</td>
+                    </tr>
+                    <tr>
+                      <td>Alter:</td>
+                      <td></td>
+                      <td>Druckzeit:</td>
+                      <td>10/11/2026 16:30</td>
+                    </tr>
+                  </tbody>
+                </table>
+                <table class="table table-dark">
+                  <tbody>
+                    <tr>
+                      <td>Parameter</td>
+                      <td>Ergebnis</td>
+                      <td>Ref.-Bereich</td>
+                      <td>Einheit</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </article>
+
+              <div class="carousel-caption d-md-block bg-secondary opacity-75">
+                <h5>PDF</h5>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <article class="format-item">
+                MSH|^~\&|Z3|Zybio|||20260514164334||OUL^R22^OUL_R22|20260514164334194284|P|2.6||||||UNICODE<br>
+                PID|1||^^^^MR||^|||0<br>
+                PV1|1|0|^^|||||||||||||||||0<br>
+                OBR|1||4711|01001^Automated
+                Count^99MRC|||20260219143938|||||||||||||||||HM||||||||service<br>
+                SPM|1|||BLD^Blood^HL70070<br>
+                OBX|1|IS|03001^Take Mode^99MRC||O||||||F<br>
+                OBX|2|IS|03002^Blood Mode^99MRC||W||||||F<br>
+                OBX|3|IS|03003^Test Mode^99MRC||CBC||||||F<br>
+                OBX|4|NM|31525-0^Age^LN||-1|yr|||||F<br>
+                OBX|5|IS|04001^Ref Group^99MRC||1||||||F<br>
+                OBX|6|NM|6790-2^WBC^LN||0.20|10^3/μL|3.5000-9.5000|L~A|||F<br>
+                OBX|7|NM|731-0^LYM#^LN||***|10^3/μL|1.1000-3.2000|A|||F<br>
+                OBX|8|NM|33154-7^MID#^LN||***|10^3/μL|0.1000-1.5000|A|||F<br>
+                OBX|9|NM|19023-1^GRAN#^LN||***|10^3/μL|1.8000-6.3000|A|||F<br>
+                OBX|10|NM|736-9^LYM%^LN||***|%|20.0000-50.0000|A|||F<br>
+                OBX|11|NM|33155-4^MID%^LN||***|%|3.0000-15.0000|A|||F<br>
+                OBX|12|NM|21482-6^GRAN%^LN||***|%|40.0000-75.0000|A|||F<br>
+                OBX|13|NM|789-8^RBC^LN||0.00|10^6/μL|3.8000-5.8000|L~A|||F<br>
+                OBX|14|NM|718-7^HGB^LN||0.0|g/dL|11.5000-17.5000|L~A|||F<br>
+                OBX|15|NM|4544-3^HCT^LN||0.0|%|35.0000-50.0000|L~A|||F<br>
+                OBX|16|NM|787-2^MCV^LN||***|fL|82.0000-100.0000|A|||F<br>
+                OBX|17|NM|785-6^MCH^LN||***|pg|27.0000-34.0000|A|||F<br>
+                OBX|18|NM|786-4^MCHC^LN||***|g/dL|31.6000-35.4000|A|||F<br>
+                OBX|19|NM|788-0^RDW-CV^LN||***|%|11.5000-16.0000|A|||F<br>
+                OBX|20|NM|22000-5^RDW-SD^LN||***|fL|35.0000-56.0000|A|||F<br>
+                OBX|21|NM|777-3^PLT^LN||4|10^3/μL|125.0000-350.0000|L~A|||F<br>
+                OBX|22|NM|33623-1^MPV^LN||***|fL|6.5000-12.0000|A|||F<br>
+                OBX|23|NM|33207-3^PDW^LN||***|fL|9.0000-17.0000|A|||F<br>
+                OBX|24|NM|12003^PCT^99MRC||***|%|0.1080-0.2820|A|||F<br>
+                OBX|25|NM|35167-7^P-LCC^LN||***|10^3/μL|30.0000-90.0000|A|||F<br>
+                OBX|26|NM|49386-7^P-LCR^LN||***|%|11.0000-45.0000|A|||F<br>
+                OBX|27|IS|14001^Background/Aspirati on Abn.^99MRC||||||||F<br>
+                OBX|28|IS|09001^Remark^99MRC||||||||F<br>
+              </article>
+
+              <div class="carousel-caption d-md-block bg-secondary opacity-75">
+                <h5>HL7 V2.6</h5>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <article class="format-item">
+                01380006310<br>
+                014810000883<br>
+                01292182.1<br>
+                01330004711<br>
+                0193101Mustermann<br>
+                0123102Max<br>
+                0158402HEMA00<br>
+                017620019022026<br>
+                0156201144219<br>
+                0376228WBC=5.79 10^3/uL (3.5 - 9.5)<br>
+                0386228Lym#=1.74 10^3/uL (1.1 - 3.2)<br>
+                0386228Mid#=0.27 10^3/uL (0.1 - 1.5)<br>
+                0396228Gran#=3.78 10^3/uL (1.8 - 6.3)<br>
+                0346228Lym%=30.0 % (20.0 - 50.0)<br>
+                0326228Mid%=4.7 % (3.0 - 15.0)<br>
+                0356228Gran%=65.3 % (40.0 - 75.0)<br>
+                0376228RBC=5.03 10^6/uL (3.8 - 5.8)<br>
+                0366228HGB=14.5 g/dL (11.5 - 17.5)<br>
+                0336228HCT=44.6 % (35.0 - 50.0)<br>
+                0356228MCV=88.8 fL (82.0 - 100.0)<br>
+                0346228MCH=28.9 pg (27.0 - 34.0)<br>
+                0376228MCHC=32.5 g/dL (31.6 - 35.4)<br>
+                0366228RDW-CV=13.4 % (11.5 - 16.0)<br>
+                0376228RDW-SD=39.7 fL (35.0 - 56.0)<br>
+                0406228PLT=260 10^3/uL (125.0 - 350.0)<br>
+                0326228MPV=8.6 fL (6.5 - 12.0)<br>
+                0336228PDW=16.3 fL (9.0 - 17.0)<br>
+                0366228PCT=0.225 % (0.108 - 0.282)<br>
+                0396228P-LCC=42 10^3/uL (30.0 - 90.0)<br>
+                0356228P-LCR=16.3 % (11.0 - 45.0)<br>
+              </article>
+              <div
+                class="carousel-caption d-md-block bg-secondary opacity-75">
+                <h5>GDT V2.1</h5>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <article class="format-item">
+                01380008220<br>
+                014810000310<br>
+                0199212LDT1014.01<br>
+                0190201BSNR_NBSNR<br>
+                0350203(N)BSNR-/Praxisbezeichnung<br>
+                0180212999999900<br>
+                0290211Arztname/Erläuterung<br>
+                0350205Straße der (N)BSNR-Adresse<br>
+                014021512345<br>
+                0320216Ort der (N)BSNR-Adresse<br>
+                0188300Testlabor<br>
+                0250101KBV___Prüfnummer<br>
+                01091064<br>
+                0128312000<br>
+                017910320260219<br>
+                01380008204<br>
+                014810001836<br>
+                01384054711<br>
+                0193101Mustermann<br>
+                0123102Max<br>
+                0348311Auftragsnummer des Labors<br>
+                0388310Auftragsnummer des Einsenders<br>
+                017830120261003<br>
+              </article>
+
+              <div
+                class="carousel-caption d-md-block bg-secondary opacity-75">
+                <h5>LDT v2.x</h5>
+              </div>
+            </div>
+          </div>
+          <!-- Buttons -->
+          <button
+            class="carousel-control-prev"
+            data-bs-slide="prev"
+            data-bs-target="#slider-formats">
+            <span class="carousel-control-prev-icon"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            data-bs-slide="next"
+            data-bs-target="#slider-formats">
+            <span class="carousel-control-next-icon"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
       </section>
       <!-- Installation -->
       <section id="setup">
         <h3>Installation der Software</h3>
-        <p><a href="installation.html" class="text-reset text-decoration-underline">Hier ist die Beschreibung.</a></p>
+        <p><a href="installation.html"
+            class="text-reset text-decoration-underline">Hier ist die
+            Beschreibung.</a></p>
       </section>
       <!-- Demo -->
       <section id="demo">
         <h3>Einschränkung der Demo-Software</h3>
         <p>
-          Die aktuelle Demo-Software ist hier im Download-Bereich verfügbar. Mit dieser Software kann man sich ein Bild machen, ob die lizenzierte Version nützlich in der eigenen Arbeitsumgebung sein könnte.<br>
-          <strong>Die Einschränkung der Demo-Software ist, dass zufällig ausgewählte Messwerte im Laborbericht nicht sichtbar sind.</strong>
-          Alle implementierten medizinischen Datenformate können aber zumindest gelesen und in Klartext konvertiert werden.
+          Die aktuelle Demo-Software ist hier im Download-Bereich verfügbar. Mit
+          dieser Software kann man sich ein Bild machen, ob die lizenzierte
+          Version nützlich in der eigenen Arbeitsumgebung sein könnte.<br>
+          <strong>Die Einschränkung der Demo-Software ist, dass zufällig
+            ausgewählte Messwerte im Laborbericht nicht sichtbar sind.</strong>
+          Alle implementierten medizinischen Datenformate können aber zumindest
+          gelesen und in Klartext konvertiert werden.
         </p>
       </section>
       <!-- Preise -->
       <section id="pricing">
         <h3>Preise</h3>
         <p>
-          µLabTool hat sich von einem einfachen HL7-Konverter zu einem erweiterbaren Middleware-System entwickelt.<br>
-          Bis zum aktuellen Zeitpunkt stecken an die 200 Arbeitsstunden in diesem Projekt. Wenn etwas mit Liebe entwickelt und ständig gepflegt wird, dann bedeutet das Aufwand. Mit dem angegebenen Preis für eine Laborgeräte-Lizenz machen Sie den Entwickler nicht reich. - Aber Sie geben ihm Anerkennung.
+          µLabTool hat sich von einem einfachen HL7-Konverter zu einem
+          erweiterbaren Middleware-System entwickelt.<br>
+          Bis zum aktuellen Zeitpunkt stecken an die 200 Arbeitsstunden in
+          diesem Projekt. Wenn etwas mit Liebe entwickelt und ständig gepflegt
+          wird, dann bedeutet das Aufwand. Mit dem angegebenen Preis für eine
+          Laborgeräte-Lizenz machen Sie den Entwickler nicht reich. - Aber Sie
+          geben ihm Anerkennung.<br>
+          <strong>Die Preise verstehen sich netto (exkl. Umsatzsteuer).</strong>
         </p>
         <div class="container">
           <div class="row mt-5">
@@ -415,7 +435,8 @@
                   <h2 class="fs-1 fw-bold mt-4 mb-3">€100,-</h2>
                   <div>
                     <h4 class="fw-bold">einmalig</h4>
-                    <p>(Gebühr entfällt, wenn Software selbständig installiert wird.)</p>
+                    <p>(Gebühr entfällt, wenn Software selbständig installiert
+                      wird.)</p>
                   </div>
                 </div>
               </div>
@@ -426,7 +447,9 @@
                 <div class="card-body">
                   <div>
                     <h4 class="fw-bold">Lizenz für 1 Laborgerät</h4>
-                    <p class="text-white">derzeit <a href="#devices" class="text-reset text-decoration-underline">4 verschiedene Geräte</a> unterstützt</p>
+                    <p class="text-white">derzeit <a href="#devices"
+                        class="text-reset text-decoration-underline">4
+                        verschiedene Geräte</a> unterstützt</p>
                   </div>
                   <h2 class="fs-1 fw-bold mt-4 mb-3">€400,-</h2>
                   <div>
@@ -442,12 +465,15 @@
                 <div class="card-body">
                   <div>
                     <h4 class="fw-bold">Lizenz für 1 Exportformat</h4>
-                    <p class="text-white">derzeit <a href="#formats" class="text-reset text-decoration-underline">4 Exportformate</a> umgesetzt</p>
+                    <p class="text-white">derzeit <a href="#formats"
+                        class="text-reset text-decoration-underline">4
+                        Exportformate</a> umgesetzt</p>
                   </div>
                   <h2 class="fs-1 fw-bold mt-4 mb-3">€80,-</h2>
                   <div>
                     <h4 class="fw-bold">einmalig</h4>
-                    <p>(Auswahl mind. eines Formats pro Lizenz verpflichtend!)</p>
+                    <p>(Auswahl mind. eines Formats pro Lizenz
+                      verpflichtend!)</p>
                   </div>
                 </div>
               </div>
@@ -461,13 +487,11 @@
         <div class="container my-3">
           <div class="row align-items-center">
             <div class="col-md-2">
-              <a href="https://www.neutec.at/"
-                ><img
+              <a href="https://www.neutec.at/"><img
                   src="./img/neutec.jpg"
                   class="img-fluid"
                   alt="NEUTEC Medizintechnik"
-                  width="30px"
-              /></a>
+                  width="30px" /></a>
             </div>
             <div class="col-md-10">
               NEUTEC Medizintechnik - Initiator dieses Softwareprojekts
@@ -478,11 +502,22 @@
       <!-- Kontakt -->
       <section id="contact">
         <h3>Kontaktdaten</h3>
-        <ul>
-          <li>Thomas Mühlbauer</li>
-          <li><a href="mailto:dev@muehlis.eu" class="text-reset text-decoration-underline"><strong>dev@muehlis.eu</strong></a>
-          </li>
-        </ul>
+        <div class="container my-3">
+          <div class="row align-items-center">
+            <div class="col-md-2">
+              <img src="./img/Problemlösung.jpg"
+                alt="Ich, so wie meistens - mit lustigem T-Shirt">
+            </div>
+            <div class="col-md-10">
+              <ul>
+                <li>Thomas Mühlbauer</li>
+                <li><a href="mailto:dev@muehlis.eu"
+                    class="text-reset text-decoration-underline"><strong>dev@muehlis.eu</strong></a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
       </section>
       <!-- Footer -->
       <footer class="d-flex bg-primary text-white-50">
