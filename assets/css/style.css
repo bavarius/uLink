@@ -41,3 +41,11 @@ li {
 .table-margin {
   margin-bottom: 50px;
 }
+
+/* active radio-button as tile on blue background */
+.btn-check:checked + .btn-outline-light {
+  background-color: #ffffff;
+  color: #0d6efd;
+  border-color: #ffffff;
+  box-shadow: 0 0 0 0.25rem rgb(39, 248, 2);
+}

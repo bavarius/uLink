@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css" />
+    <link rel="icon" type="image/png" href="./img/favicon.png" />
+    <link rel="stylesheet" type="text/css" href="./assets/css/style.css" />
+    <title>Kontakt – µLabTool</title>
+  </head>
+  <body class="bg-primary text-light">
+    <nav class="navbar navbar-expand-md navbar-dark fixed-top">
+      <div class="container-md bg-primary text-light">
+        <a href="index.html" class="navbar-brand">µLabTool</a>
+        <button
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          class="navbar-toggler">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a href="index.html" class="nav-link">Home</a>
+            </li>
+            <li class="nav-item">
+              <a href="downloads.html" class="nav-link">Downloads</a>
+            </li>
+            <li class="nav-item">
+              <a href="installation.html" class="nav-link">Installation</a>
+            </li>
+            <li class="nav-item">
+              <a href="index.html#pricing" class="nav-link">Preise</a>
+            </li>
+            <li class="nav-item">
+              <a href="index.html#partners" class="nav-link">Partner</a>
+            </li>
+            <li class="nav-item">
+              <a href="kontakt.html" class="nav-link active">Kontakt</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container-md bg-primary text-light pt-5 mt-5">
+      <section class="bg-primary mb-5" style="max-width: 780px;">
+        <h1 class="mb-3">Kontakt</h1>
+        <p class="mb-4">Schreiben Sie uns direkt eine Anfrage oder Bestellung zu
+          µLabTool.</p>
+
+        <div id="formAlert" class="alert d-none" role="alert"></div>
+
+        <form id="contactForm" action="./send_contact.php" method="post"
+          novalidate>
+          <h2 class="h4 mb-3">Kontaktinformationen</h2>
+
+          <div class="row g-3 mb-3">
+            <div class="col-md-6">
+              <label for="vorname" class="form-label">Vorname *</label>
+              <input type="text" class="form-control" id="vorname"
+                name="vorname" required />
+              <div class="invalid-feedback">Bitte geben Sie Ihren Vornamen
+                ein.</div>
+            </div>
+            <div class="col-md-6">
+              <label for="nachname" class="form-label">Nachname *</label>
+              <input type="text" class="form-control" id="nachname"
+                name="nachname" required />
+              <div class="invalid-feedback">Bitte geben Sie Ihren Nachnamen
+                ein.</div>
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <label for="firma" class="form-label">Firma</label>
+            <input type="text" class="form-control" id="firma" name="firma" />
+          </div>
+
+          <div class="row g-3 mb-4">
+            <div class="col-md-6">
+              <label for="email" class="form-label">E-Mail *</label>
+              <input type="email" class="form-control" id="email" name="email"
+                required />
+              <div class="invalid-feedback">Bitte geben Sie eine gültige
+                E-Mail-Adresse ein.</div>
+            </div>
+            <div class="col-md-6">
+              <label for="phone" class="form-label">Tel</label>
+              <input type="tel" class="form-control" id="phone" name="phone" />
+            </div>
+          </div>
+
+          <!-- Optionsgruppe: Anfrage / Bestellung -->
+          <fieldset class="mb-4">
+            <legend class="col-form-label pt-0 fw-semibold">Art des
+              Anliegens</legend>
+            <div class="d-flex flex-wrap gap-2" role="group"
+              aria-label="Art des Anliegens">
+              <input type="radio" class="btn-check" name="anliegen"
+                id="anliegenAnfrage" value="Anfrage" checked
+                autocomplete="off" />
+              <label class="btn btn-outline-light px-4 py-2 fw-semibold"
+                for="anliegenAnfrage">Anfrage</label>
+
+              <input type="radio" class="btn-check" name="anliegen"
+                id="anliegenBestellung" value="Bestellung" autocomplete="off" />
+              <label class="btn btn-outline-light px-4 py-2 fw-semibold"
+                for="anliegenBestellung">Bestellung</label>
+            </div>
+          </fieldset>
+
+          <h2 class="h4 mb-3">Ich interessiere mich für...</h2>
+
+          <!-- Optionsgruppe: Laborgeräte-Kommunikation (Mehrfachauswahl) -->
+          <fieldset class="mb-4">
+            <legend
+              class="col-form-label pt-0 fw-semibold">Laborgeräte-Kommunikation</legend>
+            <div class="row row-cols-1 row-cols-sm-2 g-2">
+              <div class="col">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox"
+                    name="geraete[]" id="devZybio" value="Zybio Z3 CRP" />
+                  <label class="form-check-label" for="devZybio">Zybio Z3
+                    CRP</label>
+                </div>
+              </div>
+              <div class="col">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox"
+                    name="geraete[]" id="devMythic" value="Mythic 18" />
+                  <label class="form-check-label" for="devMythic">Mythic
+                    18</label>
+                </div>
+              </div>
+              <div class="col">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox"
+                    name="geraete[]" id="devClinitek" value="Clinitek Status" />
+                  <label class="form-check-label" for="devClinitek">Clinitek
+                    Status</label>
+                </div>
+              </div>
+              <div class="col">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox"
+                    name="geraete[]" id="devUrisys" value="Urisys 1100" />
+                  <label class="form-check-label" for="devUrisys">Urisys
+                    1100</label>
+                </div>
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- Optionsgruppe: Exportformate (Mehrfachauswahl) -->
+          <fieldset class="mb-4">
+            <legend
+              class="col-form-label pt-0 fw-semibold">Exportformate</legend>
+            <div class="row row-cols-1 row-cols-sm-2 g-2">
+              <div class="col">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox"
+                    name="formate[]" id="fmtPdf" value="PDF" />
+                  <label class="form-check-label" for="fmtPdf">PDF</label>
+                </div>
+              </div>
+              <div class="col">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox"
+                    name="formate[]" id="fmtHl7" value="HL7 V2.6" />
+                  <label class="form-check-label" for="fmtHl7">HL7 V2.6</label>
+                </div>
+              </div>
+              <div class="col">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox"
+                    name="formate[]" id="fmtGdt" value="GDT2.1" />
+                  <label class="form-check-label" for="fmtGdt">GDT2.1</label>
+                </div>
+              </div>
+              <div class="col">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox"
+                    name="formate[]" id="fmtLdt" value="LDT2.x" />
+                  <label class="form-check-label" for="fmtLdt">LDT2.x</label>
+                </div>
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- Kommentare -->
+          <div class="mb-4">
+            <label for="kommentare"
+              class="form-label fw-semibold">Kommentar/Bemerkung</label>
+            <textarea class="form-control" id="kommentare" name="kommentare"
+              rows="6"></textarea>
+          </div>
+
+          <div class="d-flex flex-wrap gap-3 align-items-center">
+            <button type="submit" id="submitBtn"
+              class="btn btn-light text-primary fw-semibold">Speichern</button>
+          </div>
+        </form>
+      </section>
+    </div>
+
+    <!-- Don't go past here -->
+    <div style="margin-top: 350px"></div>
+    <script src="./assets/js/bootstrap.bundle.min.js"></script>
+    <script>
+        (function () {
+          const form = document.getElementById("contactForm");
+          const alertBox = document.getElementById("formAlert");
+          const submitBtn = document.getElementById("submitBtn");
+
+          function showAlert(type, message) {
+            alertBox.className = `alert alert-${type}`;
+            alertBox.textContent = message;
+            alertBox.scrollIntoView({ behavior: "smooth", block: "nearest" });
+          }
+
+          form.addEventListener("submit", async function (e) {
+            e.preventDefault();
+            form.classList.add("was-validated");
+
+            if (!form.checkValidity()) {
+              showAlert("warning", "Bitte füllen Sie alle Pflichtfelder (Vorname, Nachname, gültige E-Mail) aus.");
+              return;
+            }
+
+            submitBtn.disabled = true;
+            submitBtn.textContent = "Wird gespeichert...";
+
+            try {
+              const response = await fetch(form.action, {
+                method: "POST",
+                headers: { "Accept": "application/json" },
+                body: new FormData(form)
+              });
+
+              const rawText = await response.text();
+              let result;
+              try {
+                result = JSON.parse(rawText);
+              } catch (parseErr) {
+                throw new Error("Ungültige Serverantwort (PHP wurde eventuell nicht ausgeführt).");
+              }
+
+              if (response.ok && result.ok) {
+                showAlert("success", result.message || "Vielen Dank! Ihre Angaben wurden in der Datenbank gespeichert.");
+                form.reset();
+                form.classList.remove("was-validated");
+              } else {
+                showAlert(
+                  "danger",
+                  result.message || "Fehler beim Speichern der Formulardaten."
+                );
+              }
+            } catch (err) {
+              showAlert(
+                "danger",
+                "Verbindung zu send_contact.php fehlgeschlagen. Prüfen Sie, ob die Seite über den Webserver der DS124 (nicht als lokale Datei) aufgerufen wird und PHP aktiv ist."
+              );
+            } finally {
+              submitBtn.disabled = false;
+              submitBtn.textContent = "Speichern";
+            }
+          });
+        })();
+      </script>
+  </body>
+</html>
